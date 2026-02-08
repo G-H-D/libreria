@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto Backend</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📚 Librería</h1>
+
+        <div class="acciones">
+            <button onclick="cargarDatosDesdeAPI()">Cargar libros</button>
+        </div>
+
+        <form id="formLibro" class="formulario">
+            <h2>➕ Agregar libro</h2>
+
+            <input type="text" id="titulo" placeholder="Título *" required>
+            <input type="number" id="paginas" placeholder="Páginas *" required>
+            <input type="number" id="id_autor" placeholder="ID Autor *" required>
+            <input type="text" id="editorial" placeholder="Editorial">
+            <input type="text" id="fechaPub" placeholder="Fecha de Publicacion">
+
+            <button type="submit">Agregar</button>
+        </form>
+
+        <div class="lista">
+            <div class="encabezado-lista">
+                <span class="col-titulo">Título</span>
+                <span class="col-autor">Autores</span>
+                <span class="col-fecha">Fecha</span>
+                <span class="col-accion"></span>
+            </div>
+
+            <ul id="lista"></ul>
+        </div>
+
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

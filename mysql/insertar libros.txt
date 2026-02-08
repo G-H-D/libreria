@@ -1,0 +1,73 @@
+INSERT INTO libros (titulo, paginas, fechaPub, editorial, id_autor) VALUES
+
+-- Juan Rulfo
+('Pedro Páramo', 296, 1955, "HarperLibros", 2),
+
+-- Julio Cortázar
+('Rayuela', 343, 1963, "Sudamericana", 3),
+
+-- Isabel Allende
+('La casa de los espíritus', 455, 1982, "Editorial Sudamericana", 4),
+
+-- Carlos Ruiz Zafón
+('La sombra del viento', 444, 2001, "Planeta", 5),
+
+-- Mario Benedetti
+('La tregua', 234, 1960-12-12, "Sudamericana", 6),
+
+-- Jorge Luis Borges
+('El Aleph', 506, 1945, NULL, 7),
+
+-- Horacio Quiroga
+('Cuentos de la selva', 788, 1918, "Cooperativa editorial", 8),
+
+-- Mario Vargas Llosa
+('La ciudad y los perros', 1900, 1963, "Seix Barral", 9),
+('Pantaleón y las visitadoras', 722, 1973, "Seix Barral", 9),
+('Conversación en La Catedral', 1009, 1969, "Seix Barral", 9),
+
+-- Ernesto Sabato
+('El túnel', 809, 1948, NULL, 10),
+
+-- Carlos Fuentes
+('Aura', 541, 1962, NULL, 11),
+
+-- Roberto Bolaño
+('Los detectives salvajes', 556, 1998, "Editorial Anagrama", 12),
+('2666', 332, 2004, "Editorial Anagrama", 12),
+
+-- Juan Ramón Jiménez
+('Platero y yo', 987, 1914, NULL, 13),
+
+-- Gabriel García Márquez
+('El coronel no tiene quien le escriba', 200, 1961, NULL, 14),
+('El amor en los tiempos del cólera', 1099, 1985, NULL, 14),
+('Historia de un náufrago', 444, 1955, NULL, 14),
+
+-- Arturo Pérez-Reverte
+('La Reina del Sur', 566, 2002, "Auguirre Ed", 15),
+('La piel del tambor', 872, 1995, "Auguirre Ed", 15),
+('El maestro de esgrima', 245, 1988, "Auguirre Ed", 15),
+
+-- Ildefonso Falcones
+('La catedral del mar', 444, 2006, NULL, 16),
+
+-- Ramón J. Sender
+('Requiem por un campesino español', 232, 1953, NULL, 17),
+
+-- Almudena Grandes
+('El corazón helado', 299, 2007, NULL, 18),
+
+-- Carlos Castaneda
+('Las enseñanzas de Don Juan', 150, 1968, "University of California Press", 19),
+('Una realidad aparte', 250, 1968, "University of California Press", 19),
+('Viaje a Ixtlán', 288, 1972, "University of California Press", 19),
+('Relatos de poder', 300, 1974, "University of California Press", 19),
+('El segundo anillo de poder', 177, 1977, "University of California Press", 19),
+('El don del águila', 199, 1981, "University of California Press", 19),
+('El fuego interno', 367, 1984, "University of California Press", 19),
+('El conocimiento silencioso', 421, 1968, "University of California Press", 19),
+('El arte de ensoñar', 278, 1993, "University of California Press", 19),
+('Pases mágicos', 434, 1997, "University of California Press", 19),
+('La rueda del tiempo', 208, 2008, "University of California Press", 19),
+('El lado activo del infinito', 300, 1998, "University of California Press", 19);

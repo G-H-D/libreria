@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+.acciones {
+    margin-bottom: 20px;
+}
+
+.formulario {
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.formulario input {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+.formulario button {
+    padding: 8px 12px;
+}
+
+.lista ul {
+    list-style: none;
+    padding: 0;
+}
+
+.lista li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.lista button {
+    padding: 4px 8px;
+}
+
+.eliminarLibro {
+  background-color: red;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.encabezado-lista {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 120px;
+    font-weight: bold;
+    padding: 8px 0;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.col-titulo {
+    text-align: left;
+}
+
+.col-autor {
+    text-align: left;
+}
+
+.col-accion {
+    text-align: right;
+}
+.col-fecha {
+    text-align: left;
+}
